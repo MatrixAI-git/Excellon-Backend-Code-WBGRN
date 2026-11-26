@@ -1,0 +1,8 @@
+// The object is not supported in ABAP development tools for VS Code.
+// Please use ABAP development tools for Eclipse or SAP GUI to edit this object.
+// adt://NQX/sap/bc/adt/vit/wb/object_type/g4ba/object_name/ZSB_MAN_GATE
+{
+  "name": "ZSB_MAN_GATE",
+  "type": "G4BA/",
+  "abapLanguageVersion": "cloudDevelopment"
+}

@@ -1,0 +1,9 @@
+{
+  "formatVersion": "ADT-4",
+  "header": {
+    "description": "Class For SAP TO DMS Posting",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "fixPointArithmetic": true
+}

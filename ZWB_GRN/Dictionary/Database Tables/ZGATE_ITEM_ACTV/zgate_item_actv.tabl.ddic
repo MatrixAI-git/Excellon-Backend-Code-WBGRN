@@ -1,0 +1,22 @@
+@EndUserText.label : 'WB GRN Item Table Active Or Main Table'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zgate_item_actv {
+
+  key client      : abap.clnt not null;
+  key dmsrefno    : abap.char(25) not null;
+  key doc_count   : abap.numc(5) not null;
+  key itemnumber  : abap.numc(5) not null;
+  material        : abap.char(40);
+  quantity        : abap.dec(13,3);
+  unitofmeasure   : abap.unit(3);
+  storagelocation : abap.char(4);
+  posting_ind     : abap.char(1);
+  matdoc303       : abap.char(25);
+  @Semantics.quantity.unitOfMeasure : 'zdt_grn__item.unitofmeasure'
+  doc_quan303     : abap.quan(13,3);
+  plant           : werks_d;
+
+}

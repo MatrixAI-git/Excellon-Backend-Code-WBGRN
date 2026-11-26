@@ -1,0 +1,17 @@
+@EndUserText.label : 'DB Placeholder Table for Schd Line Sync'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdt_slin_sync {
+
+  key client            : abap.clnt not null;
+  key sap_uuid          : sysuuid_x16 not null;
+  key purchaseorder     : abap.char(10) not null;
+  key purchaseorderitem : abap.char(6) not null;
+  schdline              : abap.numc(4);
+  menge                 : abap.dec(13,2);
+  status                : abap.char(3);
+  message               : abap.char(30);
+
+}

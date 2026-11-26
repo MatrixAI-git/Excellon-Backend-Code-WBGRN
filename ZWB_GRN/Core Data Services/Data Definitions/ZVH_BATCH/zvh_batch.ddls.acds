@@ -1,0 +1,34 @@
+@AbapCatalog.viewEnhancementCategory: [#NONE]
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Value Help view For Batch'
+@Metadata.ignorePropagatedAnnotations: true
+@Search.searchable: true
+define view entity ZVH_batch
+  as select from I_MatlStkAtKeyDateInAltUoM( P_KeyDate : $session.system_date )
+  
+{
+
+      @Search.defaultSearchElement: true
+  key Product,
+  key Plant,
+  key StorageLocation,
+      @Search.defaultSearchElement: true
+  key Batch,
+      MaterialBaseUnit,
+
+      @Semantics.quantity.unitOfMeasure: 'MaterialBaseUnit'
+      sum( MatlWrhsStkQtyInMatlBaseUnit ) as AvailableQuantity
+}
+where 
+  Plant                     = '18AA'
+  and StorageLocation           = '181A'
+  and Batch                     <> ''
+  and InventorySpecialStockType = ''
+  and InventoryStockType        = '01'                  // unrestricted-use stock
+  and AlternativeUnit           = MaterialBaseUnit      // avoids multiplying qty per alt UoM
+group by Product,
+         Plant,
+         StorageLocation,
+         Batch,
+         MaterialBaseUnit
+having sum( MatlWrhsStkQtyInMatlBaseUnit ) > 0

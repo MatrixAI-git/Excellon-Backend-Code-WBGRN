@@ -1,0 +1,8 @@
+// The object is not supported in ABAP development tools for VS Code.
+// Please use ABAP development tools for Eclipse or SAP GUI to edit this object.
+// adt://NQX/sap/bc/adt/vit/wb/object_type/sia7/object_name/ZBC_WB_GRN_ENTRY_0002
+{
+  "name": "ZBC_WB_GRN_ENTRY_0002",
+  "type": "SIA7/",
+  "abapLanguageVersion": "cloudDevelopment"
+}

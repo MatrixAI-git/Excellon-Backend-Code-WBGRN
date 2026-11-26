@@ -1,0 +1,9 @@
+{
+  "formatVersion": "ADT-4",
+  "header": {
+    "description": "Class For GATE CRUD",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "fixPointArithmetic": true
+}

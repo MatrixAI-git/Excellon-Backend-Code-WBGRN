@@ -1,0 +1,9 @@
+// The object is not supported in ABAP development tools for VS Code.
+// Please use ABAP development tools for Eclipse or SAP GUI to edit this object.
+// adt://NQX/sap/bc/adt/vit/wb/object_type/sco1/object_name/ZCS_MATERIAL_DOCS_ENTRY
+{
+  "name": "ZCS_MATERIAL_DOCS_ENTRY",
+  "type": "SCO1/",
+  "description": "Communication scenario For WB GRN APP",
+  "abapLanguageVersion": "cloudDevelopment"
+}

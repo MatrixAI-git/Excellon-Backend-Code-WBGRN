@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Create Material Document"
+  },
+  "ui5AppDetails": {
+    "appId": "com.matrix.rap.zwbgrn"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_257626E816E6D40398C50AC45412820DD460370D_TM",
+    "semanticObject": "wbgrn",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_257626E816E6D40398C50AC45412820DD460370D_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Create Material Document",
+        "subtitle": "Create Material Document -Manual"
+      }
+    }
+  ]
+}

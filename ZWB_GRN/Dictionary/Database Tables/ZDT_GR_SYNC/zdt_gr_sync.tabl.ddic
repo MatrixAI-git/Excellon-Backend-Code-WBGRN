@@ -1,0 +1,16 @@
+@EndUserText.label : 'DB placeholder table for GR sync'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdt_gr_sync {
+
+  key client               : abap.clnt not null;
+  key sap_uuid             : sysuuid_x16 not null;
+  key materialdocument     : mblnr not null;
+  key materialdocumentitem : abap.char(4) not null;
+  key materialdocumentyear : mjahr not null;
+  status                   : abap.char(3);
+  message                  : abap.char(40);
+
+}

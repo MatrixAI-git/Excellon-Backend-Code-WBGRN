@@ -1,0 +1,10 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Table Function for Purchase Order Header",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "sourceOrigin": "abapDevelopmentTools",
+  "sourceType": "tableFunction"
+}

@@ -1,0 +1,67 @@
+@AbapCatalog.viewEnhancementCategory: [#NONE]
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Interface View of Purchase Order Item'
+@Metadata: { allowExtensions: true, ignorePropagatedAnnotations: true }
+@ObjectModel.usageType:{
+    serviceQuality: #X,
+    sizeCategory: #S,
+    dataClass: #MIXED
+}
+
+
+define view entity ZI_PDET_ITEM
+  as select from    zdt_grn__item as _item
+
+    left outer join I_ProductText as _producttext on _item.material = _producttext.Product
+    left outer join I_StorageLocation as _strloc on _item.storagelocation = _strloc.StorageLocation
+    left outer join I_Plant as _plant on _item.plant = _plant.Plant
+//    left outer join  I_ProductValuationBasic as _matcost on _item.material = _matcost.
+
+{
+  key _item.dmsrefno           as ebeln,
+  key _item.itemnumber         as ebelp,
+
+  key _item.doc_count,
+      _item.material,
+//      _item.quantity,
+      cast( _item.quantity as abap.char(30) ) as quantity,
+      _item.unitofmeasure,
+      _item.storagelocation,
+      case
+    when _item.posting_ind = ''
+        then 'N'
+    else _item.posting_ind
+end as posting_ind,
+      _item.matdoc303,
+//      cast( _item.doc_quan303 as abap.char(20) ) as doc_quan303_txt,
+//      @Semantics.quantity.unitOfMeasure: 'unitofmeasure'
+//      _item.doc_quan303,
+ cast( _item.doc_quan303 as abap.char(30) ) as doc_quan303,
+      _item.plant,
+
+      _item.plant              as werks,
+      _item.storagelocation    as lgort,
+      _item.material           as matnr,
+      _item.quantity           as menge,
+      _item.unitofmeasure      as meins,
+      _producttext.ProductName,
+      _strloc.StorageLocationName as Str_loc_name,
+      _plant.PlantName as plant_name,
+      _item.batch as batch,
+      
+      
+      cast('' as abap.char(3)) as action
+}
+
+//    cast( '' as abap.char(40) ) as maktx,
+//    cast( '' as abap.cuky )     as waers,
+//    cast( 0 as abap.dec(13,2) ) as netpr,
+//    cast( '' as abap.char(10) ) as lifnr,
+//    cast( '' as abap.char(35) ) as lname,
+
+//    tstmp_to_tims(
+//      tstmp_current_utctimestamp(),
+//      abap_system_timezone( $session.client,'NULL' ),
+//      $session.client,
+//      'NULL'
+//    ) as erzet

@@ -1,0 +1,9 @@
+// The object is not supported in ABAP development tools for VS Code.
+// Please use ABAP development tools for Eclipse or SAP GUI to edit this object.
+// adt://NQX/sap/bc/adt/vit/wb/object_type/sush/object_name/AE5F4F1A6EFEA0D23A6E02D23D2471HT
+{
+  "name": "AE5F4F1A6EFEA0D23A6E02D23D2471HT",
+  "type": "SUSH/",
+  "description": "R3TR IWSV ZSB_WB_GRN_V2                      0001",
+  "abapLanguageVersion": "cloudDevelopment"
+}

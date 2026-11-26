@@ -1,0 +1,9 @@
+// The object is not supported in ABAP development tools for VS Code.
+// Please use ABAP development tools for Eclipse or SAP GUI to edit this object.
+// adt://NQX/sap/bc/adt/vit/wb/object_type/sush/object_name/5CCDE5EA5CA508A4135ABB5B4CD572HT
+{
+  "name": "5CCDE5EA5CA508A4135ABB5B4CD572HT",
+  "type": "SUSH/",
+  "description": "R3TR G4BA ZSB_MAN_GATE",
+  "abapLanguageVersion": "cloudDevelopment"
+}

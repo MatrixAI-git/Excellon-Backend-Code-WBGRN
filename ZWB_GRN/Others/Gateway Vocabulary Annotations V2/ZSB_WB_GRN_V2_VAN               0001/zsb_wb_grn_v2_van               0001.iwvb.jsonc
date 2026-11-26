@@ -1,0 +1,8 @@
+// The object is not supported in ABAP development tools for VS Code.
+// Please use ABAP development tools for Eclipse or SAP GUI to edit this object.
+// adt://NQX/sap/bc/adt/vit/wb/object_type/iwvb/object_name/ZSB_WB_GRN_V2_VAN%20%20%20%20%20%20%20%20%20%20%20%20%20%20%200001
+{
+  "name": "ZSB_WB_GRN_V2_VAN               0001",
+  "type": "IWVB/",
+  "abapLanguageVersion": "cloudDevelopment"
+}

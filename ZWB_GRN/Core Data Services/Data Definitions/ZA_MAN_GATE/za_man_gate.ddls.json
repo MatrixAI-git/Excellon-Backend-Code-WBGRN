@@ -1,0 +1,10 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Abstract Interface View for GE - Manual'",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "sourceOrigin": "abapDevelopmentTools",
+  "sourceType": "abstractEntity"
+}

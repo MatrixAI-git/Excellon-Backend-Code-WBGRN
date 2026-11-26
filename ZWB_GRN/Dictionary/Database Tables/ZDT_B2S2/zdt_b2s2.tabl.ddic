@@ -1,0 +1,56 @@
+@EndUserText.label : 'DB for B2S2 data'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdt_b2s2 {
+
+  key client   : abap.clnt not null;
+  key sap_uuid : sysuuid_x16 not null;
+  zscpn        : abap.char(10);
+  cnfid        : abap.char(10);
+  cnfdt        : abap.dats;
+  zrgno        : abap.char(10);
+  mblnr        : mblnr;
+  mjahr        : mjahr;
+  vbeln        : vbeln;
+  aufnr        : aufnr;
+  pmbln        : mblnr;
+  pmjah        : mjahr;
+  ernam        : abap.char(12);
+  erdat        : abap.dats;
+  erzet        : abap.tims;
+  bvend        : lifnr;
+  bname        : abap.char(35);
+  svend        : lifnr;
+  sname        : abap.char(35);
+  kunnr        : kunnr;
+  cname        : abap.char(35);
+  bukrs        : bukrs;
+  ebeln        : ebeln;
+  ebelp        : ebelp;
+  werks        : werks_d;
+  lgort        : lgort_d;
+  matnr        : matnr;
+  txz01        : txz01;
+  kdmat        : matnr;
+  meins        : meins;
+  menge        : abap.dec(13,2);
+  lsmeh        : meins;
+  lsmng        : abap.dec(13,2);
+  xblnr        : abap.char(16);
+  zxdat        : abap.dats;
+  zmdir        : abap.char(1);
+  zgcat        : abap.char(4);
+  dtype        : abap.char(3);
+  gecrt        : abap.char(1);
+  grcrt        : abap.char(1);
+  chcrt        : abap.char(1);
+  pocrt        : abap.char(1);
+  porel        : abap.char(1);
+  pocnf        : abap.char(1);
+  pogmt        : abap.char(1);
+  subpo        : abap.char(1);
+  prchk        : abap.char(1);
+
+}

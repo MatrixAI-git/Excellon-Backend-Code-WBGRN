@@ -1,0 +1,17 @@
+@EndUserText.label : 'DB Placeholder Table for GE Out'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdt_gate_out {
+
+  key client   : abap.clnt not null;
+  key sap_uuid : sysuuid_x16 not null;
+  docnm        : abap.char(10);
+  docit        : abap.numc(6);
+  zrgno        : abap.char(10);
+  ernam        : abap.char(12);
+  erdat        : abap.dats;
+  erzet        : abap.tims;
+
+}

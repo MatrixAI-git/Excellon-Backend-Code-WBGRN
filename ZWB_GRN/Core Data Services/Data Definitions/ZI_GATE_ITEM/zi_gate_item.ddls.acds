@@ -1,0 +1,92 @@
+@AbapCatalog.viewEnhancementCategory: [#NONE]
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Interface View of Gate Entry - MAN Item'
+@Metadata.ignorePropagatedAnnotations: true
+@ObjectModel.usageType:{
+    serviceQuality: #X,
+    sizeCategory: #S,
+    dataClass: #MIXED
+}
+
+define view entity ZI_GATE_ITEM  as select from ZI_PDET_ITEM
+association to parent ZI_GATE_HEAD as _head on $projection.ebeln = _head.ebeln
+{
+key ZI_PDET_ITEM.ebeln as ebeln, 
+key ZI_PDET_ITEM.ebelp as ebelp,
+key ZI_PDET_ITEM.doc_count as doc_count,
+ZI_PDET_ITEM.material as material,
+ZI_PDET_ITEM.quantity as quantity,
+ZI_PDET_ITEM.unitofmeasure as unitofmeasure,
+ZI_PDET_ITEM.storagelocation as storagelocation,
+ZI_PDET_ITEM.posting_ind as posting_ind,
+ZI_PDET_ITEM.matdoc303 as matdoc_303,
+//ZI_PDET_ITEM.doc_quan303_txt as doc_quan303_txt,
+//@Semantics.quantity.unitOfMeasure: 'unitofmeasure'
+ZI_PDET_ITEM.doc_quan303 as doc_quan303,
+ZI_PDET_ITEM.plant as plant,
+ZI_PDET_ITEM.ProductName as Material_desc,
+ZI_PDET_ITEM.Str_loc_name,
+ZI_PDET_ITEM.plant_name,
+ZI_PDET_ITEM.batch,
+
+
+action,
+//ZI_PDET_ITEM.werks as werks,
+//ZI_PDET_ITEM.lgort as lgort,
+//ZI_PDET_ITEM.matnr as matnr,
+//ZI_PDET_ITEM.menge as menge,
+//ZI_PDET_ITEM.meins as meins,
+//ZI_PDET_ITEM.maktx as maktx,
+//ZI_PDET_ITEM.waers as waers,
+//ZI_PDET_ITEM.netpr as netpr,
+//ZI_PDET_ITEM.lifnr as lifnr,
+//ZI_PDET_ITEM.lname as lname,
+//ZI_PDET_ITEM.erzet as erzet,
+_head
+}
+//define view entity ZI_GATE_ITEM as select from ZI_PDET_ITEM
+//association to parent ZI_GATE_HEAD as _head on $projection.ebeln = _head.ebeln
+//association [1..*] to zdt_gate_man as _table on ZI_PDET_ITEM.ebeln = _table.ebeln
+//                                            and ZI_PDET_ITEM.ebelp = _table.ebelp
+//{
+//    key ebeln,
+//    key ebelp,
+//    case when ( _table.zrgno is not initial and _table.erzet = ZI_PDET_ITEM.erzet) then _table.zrgno
+//         when _table.zrgno is initial then ''
+//         when ( _table.zrgno is not initial and _table.erzet <> ZI_PDET_ITEM.erzet) then ''
+//         else '' 
+//     end as zrgno,
+//    werks,
+//    lgort,
+//    matnr,
+//    maktx,
+//    case when ( _table.lsmng > 0 and _table.erzet = ZI_PDET_ITEM.erzet ) then _table.lsmng 
+//         when ( _table.lsmng > 0 and _table.erzet <> ZI_PDET_ITEM.erzet ) then 0
+//         when _table.lsmng = 0 then 0
+//         else 0 
+//     end as menge,
+//    meins,
+//    waers,
+//    netpr,
+//    _table.xblnr as xblnr,
+//    case when _table.zxdat is initial then $session.system_date
+//         else _table.zxdat
+//     end as zxdat,
+//    _table.zcarr,
+//    cast('' as abap.char(3)) as xicon,
+//    case when _table.zrgno = '' then 2
+//         when _table.zrgno != '' then 3
+//         when _table.zrgno = '0000000000' then 1
+//         else 2
+//    end                      as criticality,
+//    case when _table.ztext is initial then 'Ready to Post'
+//         when _table.ztext is not initial then _table.ztext
+//         else 'Ready to Post'
+//     end as ztext,
+//    cast('' as abap.char(3)) as action,
+//    
+//    /* Associations */
+//    _head,
+//    _table   
+//}
+

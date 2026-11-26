@@ -1,0 +1,24 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "IAM App For Material Document Creation V4",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "external",
+    "uiadId": "ZWBGRN_V4_UI5R",
+    "transactionCode": "",
+    "restrictionTypeMigStatus": "notMigrated"
+  },
+  "services": [
+    {
+      "name": "ZSB_MAN_GATE",
+      "description": "Service Binding For MAN GATE",
+      "type": "odataV4",
+      "serviceId": "5CCDE5EA5CA508A4135ABB5B4CD572",
+      "uiadIdSource": "ZWBGRN_V4_UI5R",
+      "transactionCodeSource": ""
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "IAM App For Material Document Creation",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "external",
+    "uiadId": "ZWB_GRN_UI5R",
+    "transactionCode": "",
+    "restrictionTypeMigStatus": "notMigrated"
+  },
+  "services": [
+    {
+      "name": "ZSB_WB_GRN_V2                      0001",
+      "description": "Service Binding For WB GRN V2",
+      "type": "odataV2",
+      "serviceId": "AE5F4F1A6EFEA0D23A6E02D23D2471",
+      "uiadIdSource": "ZWB_GRN_UI5R",
+      "transactionCodeSource": ""
+    }
+  ]
+}

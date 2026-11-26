@@ -1,0 +1,9 @@
+// The object is not supported in ABAP development tools for VS Code.
+// Please use ABAP development tools for Eclipse or SAP GUI to edit this object.
+// adt://NQX/sap/bc/adt/vit/wb/object_type/sia1/object_name/ZBC_WB_GRN_ENTRY
+{
+  "name": "ZBC_WB_GRN_ENTRY",
+  "type": "SIA1/",
+  "description": "Business Catlog For Manual Create Material Document",
+  "abapLanguageVersion": "cloudDevelopment"
+}

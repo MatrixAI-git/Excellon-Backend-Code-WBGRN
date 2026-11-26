@@ -1,0 +1,10 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Interface View of PORD Value Help",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "sourceOrigin": "abapDevelopmentTools",
+  "sourceType": "viewEntity"
+}

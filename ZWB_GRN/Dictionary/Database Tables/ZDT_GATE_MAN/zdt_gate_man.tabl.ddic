@@ -1,0 +1,34 @@
+@EndUserText.label : 'DB table for manual gate entry'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdt_gate_man {
+
+  key client   : abap.clnt not null;
+  key sap_uuid : sysuuid_x16 not null;
+  key ebeln    : abap.char(10) not null;
+  key ebelp    : abap.numc(5) not null;
+  key lifnr    : abap.char(10) not null;
+  key matnr    : abap.char(18) not null;
+  txz01        : abap.char(40);
+  zrgno        : abap.char(10);
+  xblnr        : abap.char(16);
+  zxdat        : abap.dats;
+  ernam        : abap.char(12);
+  erdat        : abap.dats;
+  erzet        : abap.tims;
+  bukrs        : abap.char(4);
+  werks        : abap.char(4);
+  lgort        : abap.char(4);
+  opqty        : abap.dec(13,2);
+  lsmng        : abap.dec(13,2);
+  lsmeh        : abap.char(3);
+  zmdir        : abap.char(1);
+  zcarr        : abap.char(20);
+  kdmat        : abap.char(35);
+  vname        : abap.char(35);
+  ztext        : abap.char(30);
+  zgcat        : abap.char(4);
+
+}

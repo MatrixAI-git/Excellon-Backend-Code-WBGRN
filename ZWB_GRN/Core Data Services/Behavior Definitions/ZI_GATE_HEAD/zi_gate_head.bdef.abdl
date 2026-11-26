@@ -1,0 +1,97 @@
+unmanaged implementation in class zbp_i_gate_head unique;
+strict ( 1 );
+//with draft;
+
+define behavior for ZI_GATE_HEAD //alias <alias_name>
+//draft table zdft_gate_head
+//late numbering
+lock master
+authorization master ( instance )
+//etag master erdat
+{
+  //internal create;
+//  update (features : instance, precheck);
+update (features : instance);
+  //delete;
+
+  //draft action Activate optimized;
+  //draft action AdditionalSave;
+  //draft action Discard;
+  //draft action Edit;
+  //draft action Resume;
+  //draft action Share;
+
+// side effects {
+//    field ebeln affects field postingind;
+//  }
+
+
+  field ( readonly : update )   ebeln,postingind,po_Date,sto;
+
+  association _item;
+
+
+ mapping for zdt_grn__header corresponding
+  {
+    ebeln      = dmsrefno;
+    postingind = postingind;
+    po_Date    = po_date;
+    sto        = sto;
+  }
+
+}
+
+define behavior for ZI_GATE_ITEM //alias <alias_name>
+//late numbering
+//draft table zdft_gate_item
+lock dependent by _head
+authorization dependent by _head
+{
+  update (features : instance);
+field ( features : instance )batch;
+//  side effects {
+//    field doc_quan303 affects field quantity;
+//  }
+
+side effects {
+  field doc_quan303 affects field quantity, field _head.postingind;
+    field quantity affects field doc_quan303;
+    field batch       affects $self;
+     action cretgate affects entity _head;
+
+}
+
+
+//  save (finalize) action (features : instance) cretgate result [1] $self;
+action (features : instance) cretgate result [1] $self;
+
+//save (finalize) action (features : instance) cretgate;
+
+
+  field ( readonly : update)   ebeln, ebelp,doc_count,material,storagelocation,
+                                unitofmeasure,matdoc_303,quantity,plant,posting_ind,
+                                Material_desc,plant_name,Str_loc_name;
+
+  association _head;
+
+
+
+    mapping for zdt_grn__item corresponding
+
+  {
+    ebeln           = dmsrefno;
+     doc_count       = doc_count;
+    ebelp           = itemnumber;
+
+    material        = material;
+    quantity        = quantity;
+    unitofmeasure   = unitofmeasure;
+    storagelocation = storagelocation;
+    posting_ind     = posting_ind;
+    matdoc_303      = matdoc303;
+    doc_quan303     = doc_quan303;
+    plant = plant;
+
+  }
+
+}

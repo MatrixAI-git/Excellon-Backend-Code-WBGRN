@@ -1,0 +1,18 @@
+@EndUserText.label : 'DB Placeholder Table for Messages'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdt_message {
+
+  key client   : abap.clnt not null;
+  key sap_uuid : sysuuid_x16 not null;
+  zscpn        : abap.char(10);
+  budat        : abap.dats;
+  cputm        : abap.tims;
+  msgid        : abap.char(4);
+  msgno        : abap.char(4);
+  msgty        : abap.char(1);
+  mesag        : abap.char(200);
+
+}

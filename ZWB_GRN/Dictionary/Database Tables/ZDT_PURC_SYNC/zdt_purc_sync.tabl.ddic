@@ -1,0 +1,15 @@
+@EndUserText.label : 'DB placeholder table for Purchase order'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdt_purc_sync {
+
+  key client            : abap.clnt not null;
+  key sap_uuid          : sysuuid_x16 not null;
+  key purchaseorder     : abap.char(10) not null;
+  key purchaseorderitem : abap.char(6) not null;
+  status                : abap.char(3);
+  message               : abap.char(30);
+
+}

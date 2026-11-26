@@ -1,0 +1,16 @@
+@EndUserText.label : 'DB placeholder table for schedule sync'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdt_schl_sync {
+
+  key client            : abap.clnt not null;
+  key sap_uuid          : sysuuid_x16 not null;
+  key purchaseorder     : abap.char(10) not null;
+  key purchaseorderitem : abap.char(6) not null;
+  schdline              : abap.numc(4);
+  status                : abap.char(3);
+  message               : abap.char(30);
+
+}

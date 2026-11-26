@@ -1,0 +1,9 @@
+// The object is not supported in ABAP development tools for VS Code.
+// Please use ABAP development tools for Eclipse or SAP GUI to edit this object.
+// adt://NQX/sap/bc/adt/vit/wb/object_type/wapawo/object_name/ZWB_GRN
+{
+  "name": "ZWB_GRN",
+  "type": "WAPA/WO",
+  "description": "A Rap Application For WB GRN App",
+  "abapLanguageVersion": "cloudDevelopment"
+}

@@ -1,0 +1,15 @@
+@EndUserText.label : 'DB for Vendor data'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdt_vend_sync {
+
+  key client   : abap.clnt not null;
+  key sap_uuid : sysuuid_x16 not null;
+  supplier     : abap.char(10);
+  suppliername : abap.char(40);
+  status       : abap.char(3);
+  message      : abap.char(40);
+
+}

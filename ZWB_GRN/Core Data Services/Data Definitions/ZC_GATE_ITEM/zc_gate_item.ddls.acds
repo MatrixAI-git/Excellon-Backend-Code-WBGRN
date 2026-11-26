@@ -1,0 +1,45 @@
+@AccessControl.authorizationCheck: #NOT_REQUIRED
+@EndUserText.label: 'Consumption View Of Gate Entry-MAN ITEM'
+@Metadata: { allowExtensions: true, ignorePropagatedAnnotations: true }
+define view entity ZC_GATE_ITEM as projection on ZI_GATE_ITEM
+
+{
+// @UI.lineItem: [
+//    { position: 210,
+//      type: #FOR_ACTION,
+//      dataAction: 'cretgate',
+//      label: 'Create Gate Entry',
+//      invocationGrouping: #CHANGE_SET }
+//  ]
+key ebeln, 
+ key ebelp,
+ key doc_count,
+ material,
+ quantity,
+ unitofmeasure,
+ storagelocation,
+ posting_ind,
+matdoc_303,
+//@Semantics.quantity.unitOfMeasure: 'unitofmeasure'
+//doc_quan303,
+doc_quan303,
+plant,
+Material_desc,
+action,
+Str_loc_name,
+plant_name,
+
+@Consumption.valueHelpDefinition: [{
+  entity: { name: 'ZVH_batch', element: 'Batch' },
+   useForValidation: true,
+  additionalBinding: [
+    { localElement: 'material',        element: 'Product',         usage: #FILTER_AND_RESULT }
+  ]
+}]
+@ObjectModel.text.element: [ 'batch' ]
+batch,
+
+
+ _head : redirected to parent ZC_GATE_HEAD
+}
+

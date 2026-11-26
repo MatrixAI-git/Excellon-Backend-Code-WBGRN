@@ -1,0 +1,22 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Service Binding For WB GRN V2",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "bindingType": "ODATA V2",
+  "bindingTypeCategory": "ui",
+  "services": [
+    {
+      "name": "ZSB_WB_GRN_V2",
+      "versions": [
+        {
+          "serviceVersion": "1.0.0",
+          "serviceBuildVersion": "",
+          "serviceDefinition": "ZSD_MAN_GATE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+@EndUserText.label : 'DB table for GR creation'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zdt_mdoc {
+
+  key client   : abap.clnt not null;
+  key sap_uuid : sysuuid_x16 not null;
+  key zrgno    : abap.char(10) not null;
+  zscpn        : abap.char(10);
+  gdate        : abap.dats;
+  gtime        : abap.tims;
+  ernam        : abap.char(12);
+  duser        : abap.char(12);
+  erdat        : abap.dats;
+  erzet        : abap.tims;
+  lifnr        : abap.char(10);
+  kunnr        : abap.char(10);
+  matnr        : abap.char(18);
+  ebeln        : abap.char(10);
+  ebelp        : abap.numc(5);
+  bukrs        : abap.char(4);
+  werks        : abap.char(4);
+  lgort        : abap.char(4);
+  soqty        : abap.dec(13,2);
+  acqty        : abap.dec(13,2);
+  menge        : abap.dec(13,2);
+  meins        : abap.char(3);
+  lsmng        : abap.dec(13,2);
+  lsmeh        : abap.char(3);
+  zmdir        : abap.char(1);
+  txz01        : abap.char(40);
+  xblnr        : abap.char(16);
+  zxdat        : abap.dats;
+  zcarr        : abap.char(20);
+  vbeln        : abap.char(10);
+  zgent        : abap.char(10);
+  mblnr        : abap.char(10);
+  mjahr        : abap.char(4);
+  kdmat        : abap.char(35);
+  lfaid        : abap.char(10);
+  vname        : abap.char(35);
+  cname        : abap.char(35);
+  zcoln        : abap.char(10);
+  zstat        : abap.char(1);
+  zcusr        : abap.char(12);
+  zcdat        : abap.dats;
+  zuptm        : abap.tims;
+  grund        : abap.char(4);
+  zeile        : abap.numc(4);
+  zdinv        : abap.char(1);
+  ztext        : abap.char(30);
+  zgcat        : abap.char(4);
+  zedin        : abap.numc(10);
+  aufnr        : abap.char(12);
+  zconf        : abap.char(10);
+  qtchk        : abap.char(1);
+  grptp        : abap.char(10);
+  yrptp        : abap.char(4);
+
+}

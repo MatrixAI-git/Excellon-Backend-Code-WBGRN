@@ -1,0 +1,14 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "ZSB_MAN_GATE",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "customInboundService",
+    "uiadId": "",
+    "transactionCode": "",
+    "restrictionTypeMigStatus": "notMigrated"
+  }
+}

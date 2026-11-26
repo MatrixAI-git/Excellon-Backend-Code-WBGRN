@@ -1,0 +1,104 @@
+@Metadata.layer: #CUSTOMER
+@UI:{headerInfo: { typeName: 'Item Detail',
+                   typeNamePlural: 'Item Details',
+                   title: { type: #STANDARD, value: 'ebeln' },
+                   description: { type: #STANDARD, value: 'material' } } }
+annotate entity ZC_GATE_ITEM with
+{
+  @UI.facet: [
+        {
+          label: 'Item Details',
+          id: 'ItemInfo',
+          type: #COLLECTION,
+          position: 10
+        },
+        {
+          label: 'Gate Entry',
+          id: 'Gate',
+          type: #IDENTIFICATION_REFERENCE,
+          purpose: #STANDARD,
+          parentId: 'ItemInfo',
+          position: 10
+        }
+    ]
+
+ 
+  @UI.lineItem: [
+    { position: 20,
+      type: #FOR_ACTION,
+      dataAction: 'cretgate',
+      label: 'Post Document',
+      invocationGrouping: #CHANGE_SET }
+  ]
+  @UI.identification: [{ position: 20, label: 'Item' }]
+  @EndUserText.label: 'Item'
+  ebelp;
+
+
+  @UI.lineItem: [{ position: 50 }]
+  @UI.identification: [{ position: 50, label: 'Material' }]
+  @EndUserText.label: 'Material'
+  material;
+  
+  @UI.lineItem: [{ position: 51 }]
+  @EndUserText.label: 'Material Description'
+  Material_desc;
+  
+    @UI.lineItem: [{ position: 70 }]
+  @UI.identification: [{ position: 60, label: 'Plant' }]
+  @EndUserText.label: 'Plant'
+  plant;
+  
+   @UI.lineItem: [{ position: 71 }]
+  @UI.identification: [{ position: 60, label: 'Plant' }]
+  @EndUserText.label: 'Plant Description'
+  plant_name;
+
+ 
+  @UI.lineItem: [{ position: 60 }]
+  @UI.identification: [{ position: 70, label: 'UoM' }]
+  @EndUserText.label: 'UoM'
+  unitofmeasure;
+
+  @UI.lineItem: [{ position: 80 }]
+  @UI.identification: [{ position: 80, label: 'Str Loc' }]
+  @EndUserText.label: 'Storage Loc.'
+  storagelocation;
+  
+  @UI.lineItem: [{ position: 81 }]
+  @UI.identification: [{ position: 80, label: 'Str Loc' }]
+  @EndUserText.label: 'Storage Loc Description.'
+  Str_loc_name;
+
+//  @UI.lineItem: [{ position: 100 }]
+//  @UI.identification: [{ position: 100, label: 'Mat Doc 303' }]
+//  @EndUserText.label: 'Mat Doc 303'
+//  matdoc_303;
+
+  @UI.lineItem: [{ position: 110 }]
+  @UI.identification: [{ position: 110, label: 'Doc Qty 303' }]
+  @EndUserText.label: 'Dispatch Quantity'
+
+  doc_quan303;
+
+ @UI.lineItem: [{ position: 120 }]
+  @UI.identification: [{ position: 120 , label: 'Quantity' }]
+  @EndUserText.label: 'Requested Quantity'
+  
+  quantity;
+  @UI.lineItem: [{ position: 130 }]
+  @UI.identification: [{ position: 130 , label: 'Batchs' }]
+  batch;
+//    @UI.lineItem: [
+//    { position: 200,
+//      type: #FOR_ACTION,
+//      dataAction: 'cretgate',
+//      label: 'Create Gate Entry',
+//      invocationGrouping: #CHANGE_SET }
+//  ]
+//  action;
+
+
+
+
+}
